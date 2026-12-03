@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main() {
+
+  int i=1,n=20;
+
+  while(n>=i){
+    printf("%d",i);
+  }
+}
